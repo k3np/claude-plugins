@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "k3np",
+  "description": "Claude Code plugins by kenp8.",
+  "owner": {
+    "name": "kenp8"
+  },
+  "plugins": [
+    {
+      "name": "second-opinion",
+      "description": "Second opinions from Codex (GPT) and a Fable subagent on one packet: adversarial design and plan review, PR review, and blind-then-compare input on hard problems.",
+      "source": "./plugins/second-opinion",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "second-opinion",
+  "version": "0.1.0",
+  "description": "Second opinions from Codex (GPT) and a Fable subagent on one packet.",
+  "author": {
+    "name": "kenp8"
+  },
+  "repository": "https://github.com/k3np/claude-plugins",
+  "license": "MIT"
+}
